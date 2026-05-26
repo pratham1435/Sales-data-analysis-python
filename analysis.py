@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 
 #reading csv file and droping null values
 df = pd.read_csv('Superstore.csv', encoding='latin1')
-df = dropna()
+df = df.dropna()
 
 # changing datatypes
 df['Order Date'] = pd.to_datetime(df['Order Date'])
