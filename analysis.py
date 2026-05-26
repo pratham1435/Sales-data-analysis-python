@@ -1,43 +1,47 @@
-#importing Liabraries
+#importing Libraries
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Loading Dataset csv file
-df = pd.read_csv("Superstore.csv",encoding='latin1')
+#reading csv file and filling null values
+df = pd.read_csv('Superstore.csv', encoding='latin1')
+df.fillna(0)
 
-#converting date column
+# changing datatypes
 df['Order Date'] = pd.to_datetime(df['Order Date'])
-
-#removing Null Values
-df = df.dropna()
-
-#Printing Total Sales
-total_sales = df['Sales'].sum()
-print("Total_sales :",(total_sales))
-
-#Searching top 5 Products sold
-top_products = df.groupby('Product Name')['Sales'].sum().sort_values(ascending=False).head(5)
-
-print("\nTop 5 Products :\n", top_products)
-
-# Getting Month wise sale
+df['Ship Date'] = pd.to_datetime(df['Ship Date'])
 df['Month'] = df['Order Date'].dt.month
+
+total_sale = df['Sales'].sum()
+total_profit = df['Profit'].sum()
+top_products = df.groupby('Product Name')['Sales'].sum().sort_values(ascending=False).head(5)
+top_categories = df.groupby('Category')['Sales'].sum()
 monthly_sales = df.groupby('Month')['Sales'].sum()
 
-#Calculating profits
-profit = df.groupby('Category')['Profit'].sum()
+print("\nSales Summery")
+print("="*45)
+print("Total Sale :",total_sale,)
+print("Total Profit :",total_profit,"\n")
+print("="*45)
+print("\n",top_products,"\n")
+print("="*45)
+print("\n",top_categories,"\n")
+print("="*45)
+print("\n",monthly_sales)
 
-#Making Gragh of analysis
-monthly_sales.plot(kind='bar')
-
-#plt.title("Monthly Sales Trend")
-
-plt.xlabel("Month")
+monthly_sales.plot(kind='bar',color = 'green')
+plt.title("Monthly Sales Trend")
+plt.xlabel("Months")
 plt.ylabel("Sales")
 plt.show()
 
-top_products.plot(kind='bar')
-plt.title("Sales by top 5 category")
-
-plt.xlabel("Category")
+top_products.plot(kind='bar',color = 'yellow')
+plt.title("Top 5 Products")
+plt.xlabel("Products")
 plt.ylabel("Sales")
+plt.show()
+
+top_categories.plot(kind='bar',color = 'red')
+plt.title("Top Categories")
+plt.xlabel("Categories")
+plt.ylabel("Sales")
+plt.show()
