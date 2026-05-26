@@ -17,7 +17,7 @@ top_products = df.groupby('Product Name')['Sales'].sum().sort_values(ascending=F
 top_categories = df.groupby('Category')['Sales'].sum()
 monthly_sales = df.groupby('Month')['Sales'].sum()
 
-print("\nSales Summery")
+print("\nSales Summary")
 print("="*45)
 print("Total Sale :",total_sale,)
 print("Total Profit :",total_profit,"\n")
