@@ -1,43 +1,41 @@
 # Sales Data Analysis (Superstore)
 
-This is a basic data analysis project I made using Python. I used the Superstore dataset from Kaggle to understand sales and profit using simple analysis and graphs.
+This is a simple data analysis project created using Python.  
+I used the Superstore dataset to practice data cleaning, analysis, and visualization with pandas and matplotlib.
 
-## What I did
+## Project Overview
 
-- Loaded the CSV file using pandas  
-- Converted the Order Date column into datetime format  
-- Removed null values from the dataset  
+In this project, I analyzed sales and profit data to understand product performance, category-wise sales, and monthly sales trends.
 
-## Analysis
+## Tasks Performed
 
-- Calculated total sales  
-- Found top 5 products based on sales  
-- Checked sales by category  
-- Calculated profit by category  
-- Analyzed month-wise sales  
+- Loaded the dataset using pandas
+- Handled missing values
+- Converted date columns into datetime format
+- Created a separate month column from Order Date
+- Calculated total sales and total profit
+- Identified top 5 products based on sales
+- Analyzed sales by category
+- Analyzed monthly sales trend
 
 ## Visualization
 
-- Created a bar graph to show monthly sales trend using matplotlib  
+Used matplotlib to create bar charts for:
 
-## Tech Used
+- Monthly Sales Trend
+- Top 5 Products by Sales
+- Category-wise Sales
 
-- Python  
-- Pandas  
-- Matplotlib  
+## Technologies Used
 
-## How to run
+- Python
+- Pandas
+- Matplotlib
 
-```bash
+## How to Run
+
+Install required libraries:
 pip install pandas matplotlib
-python analysis.py
-```
-
-## Output
-
-- Identified top-performing products  
-- Found category-wise sales and profit  
-- Observed monthly sales trends  
 
 ## Note
 
@@ -47,3 +45,16 @@ This is a beginner-level project made to practice data analysis using Python.
 
 Pratham Kasare  
 GitHub: https://github.com/KasarePratham
+
+## Output & Graphs
+  - This project helps in understanding:
+  - Overall sales and profit
+  - Best-selling products
+  - Category performance
+  - Monthly sales patterns
+
+<img width="1536" height="754" alt="Figure_1" src="https://github.com/user-attachments/assets/a30d6f3c-1596-4331-b55d-1567bc20da8a" />
+<img width="1536" height="754" alt="Figure_2" src="https://github.com/user-attachments/assets/ab43b7b8-8ef5-41cc-aca8-4d860f87f685" />
+<img width="1536" height="754" alt="Figure_3" src="https://github.com/user-attachments/assets/afff4df0-4c2e-4924-a9bf-e59388f6636d" />
+
+
