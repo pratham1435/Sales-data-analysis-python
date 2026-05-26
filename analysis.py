@@ -2,9 +2,9 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-#reading csv file and filling null values
+#reading csv file and droping null values
 df = pd.read_csv('Superstore.csv', encoding='latin1')
-df.fillna(0, inplace = True)
+df = dropna()
 
 # changing datatypes
 df['Order Date'] = pd.to_datetime(df['Order Date'])
